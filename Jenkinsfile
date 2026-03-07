@@ -48,16 +48,6 @@ pipeline {
             }
         }
 
-   // stage('Deploy to Tomcat') {
-   // steps {
-     //   bat '''
-     //'   copy target\\Orangehrm-0.0.1-SNAPSHOT.war C:\\ProgramData\\Apache\\Tomcat\\webapps\\Orangehrm.war
-        '''
-   // }
-//}
-
-        }
-
         stage('Docker Build & Push') {
             steps {
                 bat '''
