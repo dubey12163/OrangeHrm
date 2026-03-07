@@ -2,8 +2,8 @@ pipeline {
     agent any
 
     tools {
-        maven 'Maven_3.9.12'   // Jenkins me configured Maven tool ka naam
-        jdk 'Java_25'          // Jenkins me configured JDK tool ka naam
+        maven 'Maven_3.9.12'
+        jdk 'Java_25'
     }
 
     stages {
@@ -47,23 +47,14 @@ pipeline {
                 ])
             }
         }
-
-        stage('Docker Build & Push') {
-            steps {
-                bat '''
-                docker build -t myorg/orangehrm:latest .
-                docker push myorg/orangehrm:latest
-                '''
-            }
-        }
     }
 
     post {
         always {
-            archiveArtifacts artifacts: 'target/*.jar, target/*.war', fingerprint: true
+            archiveArtifacts artifacts: 'target/*.jar', fingerprint: true
         }
         success {
-            echo 'Build, Test, and Deployment completed successfully!'
+            echo 'Build and Test completed successfully!'
         }
         failure {
             echo 'Pipeline failed. Please check logs.'
