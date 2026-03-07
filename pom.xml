@@ -7,6 +7,7 @@
   <artifactId>Orangehrm</artifactId>
   <version>0.0.1-SNAPSHOT</version>
 
+
   <name>Orangehrm</name>
   <!-- FIXME change it to the project's website -->
   <url>http://www.example.com</url>
@@ -64,6 +65,13 @@
   <groupId>io.github.bonigarcia</groupId>
   <artifactId>webdrivermanager</artifactId>
   <version>5.3.3</version> <!-- or latest from Maven Central -->
+</dependency>
+
+<!--extendreport-->
+<dependency>
+  <groupId>com.aventstack</groupId>
+  <artifactId>extentreports</artifactId>
+  <version>5.0.9</version>
 </dependency>
 
     <!-- Logging -->
