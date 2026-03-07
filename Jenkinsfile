@@ -16,7 +16,6 @@ pipeline {
 
         stage('Build') {
             steps {
-                // Maven build with tests
                 bat 'mvn clean install -DskipTests=false'
             }
         }
@@ -30,11 +29,18 @@ pipeline {
         stage('Publish Reports') {
             steps {
                 publishHTML([
+                    allowMissing: false,
+                    alwaysLinkToLastBuild: true,
+                    keepAll: true,
                     reportDir: 'target',
                     reportFiles: 'ExtentReport.html',
                     reportName: 'Extent Report'
                 ])
+
                 publishHTML([
+                    allowMissing: false,
+                    alwaysLinkToLastBuild: true,
+                    keepAll: true,
                     reportDir: 'target/cucumber-report',
                     reportFiles: 'report1.html',
                     reportName: 'Cucumber Report'
