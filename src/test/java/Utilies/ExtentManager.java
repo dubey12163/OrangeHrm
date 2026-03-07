@@ -7,7 +7,8 @@ public class ExtentManager {
 		private static ExtentReports extent; 
 		public static ExtentReports getInstance() {
 			if (extent == null) { 
-				ExtentSparkReporter reporter = new ExtentSparkReporter("target/ExtentReport.html");
+				ExtentSparkReporter reporter = new ExtentSparkReporter(System.getProperty("user.dir") + "/target/ExtentReport.html");
+
 				extent = new ExtentReports();
 				extent.attachReporter(reporter); 
 				} return extent;

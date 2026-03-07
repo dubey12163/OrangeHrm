@@ -58,7 +58,7 @@ public class StepDefinations {
 	    File source = st.getScreenshotAs(OutputType.FILE);
 	    File target = new File("./target/sceen1.png");
 	    FileUtils.copyFile(source, target);
-	    test.addScreenCaptureFromPath("./target/sceen1.png");
+	    test.addScreenCaptureFromPath("./target/sceen2.png");
 	}
 
 	@When("click on login")
