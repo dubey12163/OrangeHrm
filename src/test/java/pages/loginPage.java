@@ -6,10 +6,10 @@ import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 
 public class loginPage {
-	WebDriver ldriver;
-	public loginPage(WebDriver rdriver) {
-		ldriver=rdriver;
-		PageFactory.initElements(rdriver,this);
+	WebDriver driver;
+	public loginPage(WebDriver driver) {
+		this.driver=driver;
+		PageFactory.initElements(driver,this);
 	}
 	@FindBy(name="username")
 	WebElement username;
