@@ -37,14 +37,14 @@ pipeline {
                     reportName: 'Extent Report'
                 ])
 
-                publishHTML([
-                    allowMissing: false,
-                    alwaysLinkToLastBuild: true,
-                    keepAll: true,
-                    reportDir: 'target/cucumber-report',
-                    reportFiles: 'report1.html',
-                    reportName: 'Cucumber Report'
-                ])
+               publishHTML([
+    allowMissing: false,
+    alwaysLinkToLastBuild: true,
+    keepAll: true,
+    reportDir: 'target',
+    reportFiles: 'cucumber-report.html',
+    reportName: 'Cucumber Report'
+])
             }
         }
     }

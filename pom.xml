@@ -149,7 +149,7 @@
   <version>3.0.0-M9</version>
   <configuration>
     <includes>
-      <include>**/Runner.java</include>
+     <include>**/RunnerClass.java</include>
     </includes>
   </configuration>
 </plugin>

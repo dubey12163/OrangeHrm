@@ -17,6 +17,6 @@ import io.cucumber.junit.CucumberOptions;
         dryRun = false
 )
 
-public class RunnerClass {
+ public class RunnerClass {
 
 }
